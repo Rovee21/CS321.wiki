@@ -1,8 +1,8 @@
-###Changes Made:
+### Changes Made:
 * Added the application layer (book_service, filter_service)
 * Added the persistence layer (SQLite via search_repository)
 
-###When were these changes identified?
+### When were these changes identified?
 These changes were identified at the start of Sprint 2 when the final sprint requirements were reviewed and the need for a layered architecture became clear
 
 ### How were these changes accommodated for?
